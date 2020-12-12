@@ -3,7 +3,7 @@ This wiki captures the documentation for the grading of the project.
 ## Pages
 * [Assignment](Assignment)
   * Describes the assignment, and provides a brief high-level overview of the approach taken
-* [Installation Process](InstallProcess)
+* [Installation Process](Installation-Process)
   * provides step-by-step installation process from a clean VM to the final state
 * [Demonstration](Demonstration)
   * Narrative with screenshots demonstrating the project's requirements are met
