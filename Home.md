@@ -6,10 +6,15 @@ This wiki captures the documentation for the grading of the project.
 * [Installation Process](InstallProcess)
   * provides step-by-step installation process from a clean VM to the final state
 * [Demonstration](Demonstration)
-  * Screenshots showing the full Jenkins pipeline running after performing the installation
+  * Narrative with screenshots demonstrating the project's requirements are met
+
+## Feedback
+For the instructor grading this project, please leave feedback as issues using the following templates
+* [Feedback: Incorrect](../../issues/new?assignees=solter&labels=Instructor+Feedback&template=feedback--incorrect.md&title=Incorrect%3A+%5BDescription%5D)
+  * Use this template if something is done incorrectly for the assignment
+* [Feedback: Missing](../../issues/new?assignees=solter&labels=Instructor+Feedback&template=feedback--missing.md&title=Missing%3A+%5BWhat+is+missing%5D)
+  * Use this template if the project is missing something required for the assignment
 
 ## Links
-* [Source Code](https://github.com/solter/basicJenkinsDockerizedPipeline)
+* [Source Code](../../)
   * Source code for this repository
-* [Docker Image](TODO)
-  * The docker image built for this project
